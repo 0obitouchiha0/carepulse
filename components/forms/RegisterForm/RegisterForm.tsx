@@ -31,7 +31,6 @@ function RegisterForm({user}: RegisterFormProps) {
 	});
 
 	async function onSubmit(values: z.infer<typeof registerFormValidation>) {
-		console.log(values);
 		setIsLoading(true);
 
 		let formData;

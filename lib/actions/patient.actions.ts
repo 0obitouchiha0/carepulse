@@ -3,6 +3,7 @@ import { ID, Query } from 'node-appwrite';
 import { databases, storage, users } from '../appwrite.config';
 import { parseStringify } from '../utils';
 import {InputFile} from 'node-appwrite/file';
+import { CreateUserParams, RegisterUserParams } from '@/types';
 
 export const createUser = async (user: CreateUserParams) => {
 	try {
@@ -13,7 +14,7 @@ export const createUser = async (user: CreateUserParams) => {
 			undefined, 
 			user.name
 		);
-		console.log(newUser);
+		
 		return parseStringify(newUser);
 	// eslint-disable-next-line @typescript-eslint/no-explicit-any
 	} catch (error: any) {

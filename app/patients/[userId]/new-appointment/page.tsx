@@ -2,10 +2,11 @@ import React from 'react';
 import Image from 'next/image';
 import AppointmentForm from '@/components/forms/AppointmentForm/AppointmentForm';
 import { getPatient } from '@/lib/actions/patient.actions';
+import { SearchParamProps } from '@/types';
 
 async function NewAppointment({params: {userId}}: SearchParamProps) {
 	const patient = await getPatient(userId);
-	console.log(patient, userId);
+	
 	return (
 		<div className='flex h-screen max-h-screen'>
 			<section className='remove-scrollbar container my-auto'>

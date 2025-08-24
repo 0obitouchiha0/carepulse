@@ -14,7 +14,6 @@ export const createAppointment = async (appointment: CreateAppointmentParams) =>
 			ID.unique(),
 			appointment
 		);
-		console.log(newAppointment);
 		return parseStringify(newAppointment);
 	} catch (error) {
 		console.log('error', error);
